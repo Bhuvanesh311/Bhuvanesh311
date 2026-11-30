@@ -7,9 +7,7 @@
 <p>
   <a href="https://github.com/Bhuvanesh311"><img src="https://img.shields.io/badge/GitHub-Bhuvanesh311-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://portfolio-nine-black-40.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_Live-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Live portfolio" /></a>
-  <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-0EA5E9?style=for-the-badge" alt="Chennai, India" />
-  <img src="https://komarev.com/ghpvc/?username=Bhuvanesh311&style=for-the-badge&color=2C5364&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+  </p>
 
 </div>
 
