@@ -46,7 +46,7 @@ I build backend applications, REST APIs, and AI-powered solutions using Python. 
 
 ## 🚀 Featured Projects
 
-### 1. InferAPI – AI-Powered API Reverse Engineering Platform
+### 1. ContextAPI – AI-Powered API Reverse Engineering Platform
 
 An AI-powered platform designed to analyze technical documentation and extract API schemas using backend services and retrieval-augmented generation.
 
@@ -67,19 +67,6 @@ A backend-focused investment management platform designed for portfolio tracking
 - REST API development.
 - Database design and financial data management.
 - Foundation for investment analytics and AI/ML features.
-
-### 3. Behavioral Biases Detection & Analysis
-
-An investment analytics application designed to identify behavioral patterns and biases in investor decisions.
-
-**Technologies:** Python · Django · DRF · PostgreSQL · Machine Learning
-
-- Analysis of loss aversion and overconfidence.
-- Detection of herding and disposition effect.
-- Structured portfolio and transaction data.
-- Planned machine learning-based behavioral analysis.
-
----
 
 ## 📊 GitHub Statistics
 
