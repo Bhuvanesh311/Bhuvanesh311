@@ -5,8 +5,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+REST+APIs+with+Python;Django+%7C+FastAPI+%7C+Flask;Exploring+RAG%2C+LLMs+and+Generative+AI;Solving+real-world+problems+with+code" alt="Building REST APIs and AI-powered applications with Python" />
 
 <p>
-  <a href="https://github.com/Bhuvanesh311"><img src="https://img.shields.io/badge/GitHub-Bhuvanesh311-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://portfolio-nine-black-40.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_Live-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Live portfolio" /></a>
+  <a href="https://github.com/Bhuvanesh311"></a>
+   <a href="https://portfolio-nine-black-40.vercel.app/"></a>
   </p>
 
 </div>
