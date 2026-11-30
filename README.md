@@ -6,6 +6,7 @@
 
 <p>
   <a href="https://github.com/Bhuvanesh311"><img src="https://img.shields.io/badge/GitHub-Bhuvanesh311-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://portfolio-nine-black-40.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_Live-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Live portfolio" /></a>
   <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-0EA5E9?style=for-the-badge" alt="Chennai, India" />
   <img src="https://komarev.com/ghpvc/?username=Bhuvanesh311&style=for-the-badge&color=2C5364&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
@@ -130,6 +131,7 @@ _This list fills in after the first workflow run._
 <div align="center">
 
 <a href="https://github.com/Bhuvanesh311"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+<a href="https://portfolio-nine-black-40.vercel.app/"><img src="https://img.shields.io/badge/View_My_Portfolio-2C5364?style=for-the-badge&logo=vercel&logoColor=white" alt="View my portfolio" /></a>
 <!-- Add your real links, then remove the comment markers:
 <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
